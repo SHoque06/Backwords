@@ -1,38 +1,17 @@
-# Backwords AI
+# Backwords
 
-**Coursework Grade: 86% (First-Class)** 🎓
+This repository contains the skeleton code for CS141 Functional Programming coursework 1.
 
-A Haskell implementation of a Scrabble-inspired word game backend and automated AI player. This project was developed as a university coursework assignment, focusing on functional programming logic, optimization algorithms, and exact probability calculations.
+Please read the specification IN FULL before attempting to write your solution.
 
-## Project Scope & Context
+### Notes
 
-This project was built within a provided university skeleton codebase. The architecture and setup were predefined, and my work focused entirely on implementing the core functional programming logic, algorithmic search features, and the automated AI decision-making system.
+The word list is "safedict_full.txt" from InnovativeInventor's dict4schools project, released into the public domain:
 
-## Implemented Features
+https://github.com/InnovativeInventor/dict4schools/
 
-- **Automated AI Player:** Programmed the decision-making logic that evaluates the remaining letter bag and selects actions to maximize gameplay scores.
-- **Word Search & Optimization:** Implemented the recursive algorithms required to generate and validate all possible words from a given rack of letters.
-- **Probability Calculations:** Developed exact probability distribution models over the remaining letter bag using Haskell's rational numbers.
-- **Game Mechanics & Management:** Coded the internal logic for tile tracking, rack management, and custom recursive word scoring.
+intersected with the Levidrome list:
 
-## Core Concepts Demonstrated
+https://www.levidromelist.com/levidrome-list/dictionary
 
-- Functional programming paradigms
-- Recursion and higher-order functions
-- Pattern matching and algebraic data types
-- Search and optimization algorithms under constraints
-
-## Running
-
-This project uses the Haskell Stack build tool.
-
-Clone the repository and run:
-```bash
-stack build
-stack run
-```
-
-To execute the test suite:
-```bash
-stack test
-```
+and excluding any words of length 2 or 1.
